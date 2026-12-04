@@ -4,7 +4,7 @@ I run **[JaysMoneyGuides](https://www.jaysmoneyguides.com)** — practical, no-f
 
 ## My projects
 
-- 🌐 **[JaysMoneyGuides](https://www.jaysmoneyguides.com)** — 57+ in-depth guides on affiliate marketing, SEO & blogging, plus tools and affiliate program breakdowns
+- 🌐 **[JaysMoneyGuides](https://www.jaysmoneyguides.com)** — 59 in-depth guides on affiliate marketing, SEO & blogging, plus tools and affiliate program breakdowns
 - 📚 **[The Guide Vault](https://the-guide-vault.vercel.app)** — my ebook store: step-by-step playbooks on blogging, SEO, affiliate marketing, AI side hustles, faceless YouTube, and indie game promotion
 - 🛒 **[Gumroad store](https://jaysmoneyguides.gumroad.com)** — ebooks, the 30-Day Game Promo Pack, and low-poly 3D asset packs for game developers
 - 🕹️ **[RivalArcade](https://rivalarcadewebsite1.vercel.app)** — free competitive skill games in the browser: 1v1 duels and live arenas on identical seeds, no pay-to-win
@@ -17,6 +17,12 @@ I run **[JaysMoneyGuides](https://www.jaysmoneyguides.com)** — practical, no-f
 - SEO audits, buyer's guides, and FTC-correct affiliate disclosures
 - Blogging systems, digital products, and creator income
 - Indie game promotion and low-poly 3D assets
+
+## Tools & offers I recommend
+
+- 🎙️ **[Speechelo — AI voiceovers for faceless videos](https://muse.ai/s/speechelo-landing-page-xuxt6g9xktxtuxt0/s_sbLfTldoDX1FOXHTt2A79zWwcUOw5eax7BIGuWDK4)** — the text-to-speech tool I use for my own channels (one-time payment, no subscription)
+- 🧰 **[All my ClickBank offers & reviews](https://www.jaysmoneyguides.com/offers)** — Speechelo, Sqribble, Prezentar, InstaDoodle and Click Wealth System, each with an honest breakdown
+- 🎮 **[Low-poly 3D game assets](https://www.jaysmoneyguides.com/game-assets)** — 381 models in 14 packs for Unity, Godot and Unreal
 
 ## Get in touch
 
