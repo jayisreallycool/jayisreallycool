@@ -33,4 +33,4 @@ I run **[JaysMoneyGuides](https://www.jaysmoneyguides.com)** — practical, no-f
 ## Get in touch
 
 - Website: [jaysmoneyguides.com](https://www.jaysmoneyguides.com)
-- Email: jayisreallycool@gmail.com
+- Email: jaysmoneyguides@zohomail.com
